@@ -35,6 +35,8 @@ yarn-debug.log*
 yarn-error.log*
 .parcel-cache/
 
+.playwright-mcp/
+
 # Editor directories and files
 .idea/
 .vscode/
