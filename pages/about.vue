@@ -13,30 +13,34 @@
       </div>
       <div class="order-1 md:order-2">
         <h1
-          class="animate-hidden animate-fade-in-right mb-6 text-5xl font-bold text-gray-900 delay-100"
+          class="animate-hidden animate-fade-in-right mb-4 text-6xl leading-none font-black text-gray-900 delay-100 lg:text-7xl"
         >
           I'm Nate
+          <span class="text-amber-400">.</span>
         </h1>
-        <p class="animate-hidden animate-fade-in-right mb-8 text-xl text-gray-600 delay-200">
-          I am a manager, developer and designer
-        </p>
+        <div class="animate-hidden animate-fade-in-right mb-8 flex items-center gap-3 delay-200">
+          <div class="h-px w-8 bg-amber-400"></div>
+          <p class="text-xs font-bold tracking-widest text-gray-500 uppercase">
+            Software Engineer · UX Designer · Product Manager
+          </p>
+        </div>
 
-        <div class="prose prose-lg text-gray-700">
-          <p class="animate-hidden animate-fade-in-up mb-6 delay-400">
+        <div class="text-gray-700">
+          <p class="animate-hidden animate-fade-in-up mb-5 text-lg leading-relaxed delay-300">
             I'm a results-oriented IT leader who bridges the gap between technical innovation and
             business impact. Currently, I work as a Software Engineer at Skandinavisk Logistik A/S,
             where I design user-centered experiences and develop enterprise solutions that make
             complex logistics operations seamless.
           </p>
 
-          <p class="animate-hidden animate-fade-in-up mb-6 delay-500">
-            My journey into tech wasn't traditional—I started as an ESL teacher, which taught me how
-            to break down complex concepts and communicate clearly. This background gives me a
+          <p class="animate-hidden animate-fade-in-up mb-5 text-lg leading-relaxed delay-400">
+            My journey into tech wasn't traditional — I started as an ESL teacher, which taught me
+            how to break down complex concepts and communicate clearly. This background gives me a
             unique perspective on user experience and helps me create solutions that people actually
             want to use.
           </p>
 
-          <p class="animate-hidden animate-fade-in-up delay-600">
+          <p class="animate-hidden animate-fade-in-up text-lg leading-relaxed delay-500">
             What drives me is the intersection of design thinking and technical problem-solving. I
             love taking messy, real-world business challenges and crafting elegant solutions that
             work beautifully for both users and systems.
@@ -47,41 +51,50 @@
   </section>
 
   <!-- Three Column Section -->
-  <section class="bg-white py-16">
+  <section class="border-t border-gray-100 bg-white py-16">
     <div class="mx-auto max-w-6xl px-6">
       <div class="grid gap-12 md:grid-cols-3">
         <!-- Work History -->
         <div>
-          <h2 class="mb-6 text-2xl font-bold text-gray-900">Work History</h2>
-          <div class="space-y-6">
-            <div class="border-l-4 border-blue-500 pl-4">
-              <h3 class="font-semibold text-gray-900">Software Engineer</h3>
-              <p class="text-sm text-blue-600">Skandinavisk Logistik A/S</p>
-              <p class="text-sm text-gray-500">April 2021 - Present</p>
-              <p class="mt-2 text-sm text-gray-600">
-                Leading UX design and full-stack development for enterprise logistics solutions.
-                Improved user satisfaction across 10+ projects and enhanced developer productivity
-                by 15%.
+          <h2 class="mb-8 text-xs font-black tracking-widest text-gray-900 uppercase">
+            Work History
+          </h2>
+          <div class="space-y-8">
+            <div class="border-l-2 border-amber-400 pl-5">
+              <h3 class="font-bold text-gray-900">Software Engineer</h3>
+              <p class="mt-0.5 text-xs font-semibold tracking-wide text-gray-400 uppercase">
+                Skandinavisk Logistik A/S
+              </p>
+              <p class="mt-0.5 text-xs text-gray-400">Apr 2021 – Present</p>
+              <p class="mt-3 text-sm leading-relaxed text-gray-600">
+                Designed and built UX for 10 enterprise projects. Integrated third-party APIs,
+                improved developer productivity by up to 15%, and maintained code quality through
+                reviews and standardized practices.
               </p>
             </div>
 
-            <div class="border-l-4 border-green-500 pl-4">
-              <h3 class="font-semibold text-gray-900">Product Manager</h3>
-              <p class="text-sm text-green-600">DNA Micro Software Inc.</p>
-              <p class="text-sm text-gray-500">April 2019 - April 2021</p>
-              <p class="mt-2 text-sm text-gray-600">
-                Led planning and delivery of 4 major projects. Defined product vision, created user
-                journey maps, and collaborated with development teams to ensure on-time delivery.
+            <div class="border-l-2 border-amber-400 pl-5">
+              <h3 class="font-bold text-gray-900">Product Manager</h3>
+              <p class="mt-0.5 text-xs font-semibold tracking-wide text-gray-400 uppercase">
+                DNA Micro Software Inc.
+              </p>
+              <p class="mt-0.5 text-xs text-gray-400">Apr 2019 – Apr 2021</p>
+              <p class="mt-3 text-sm leading-relaxed text-gray-600">
+                Led planning and delivery of 4 projects on time. Defined product vision and
+                roadmaps, created user journey maps and mockups, and reported progress to executives
+                and stakeholders.
               </p>
             </div>
 
-            <div class="border-l-4 border-purple-500 pl-4">
-              <h3 class="font-semibold text-gray-900">ESL Teacher</h3>
-              <p class="text-sm text-purple-600">Golden Great Peak English Inc.</p>
-              <p class="text-sm text-gray-500">November 2016 - April 2018</p>
-              <p class="mt-2 text-sm text-gray-600">
+            <div class="border-l-2 border-amber-400 pl-5">
+              <h3 class="font-bold text-gray-900">ESL Teacher</h3>
+              <p class="mt-0.5 text-xs font-semibold tracking-wide text-gray-400 uppercase">
+                Golden Great Peak English Inc.
+              </p>
+              <p class="mt-0.5 text-xs text-gray-400">Nov 2016 – Apr 2018</p>
+              <p class="mt-3 text-sm leading-relaxed text-gray-600">
                 Developed communication skills and learned to break down complex concepts for
-                diverse learning styles—skills that directly translate to UX design.
+                diverse learning styles — skills that directly translate to UX design.
               </p>
             </div>
           </div>
@@ -89,122 +102,159 @@
 
         <!-- Skills & Technologies -->
         <div>
-          <h2 class="mb-6 text-2xl font-bold text-gray-900">Skills & Technologies</h2>
+          <h2 class="mb-8 text-xs font-black tracking-widest text-gray-900 uppercase">
+            Skills & Technologies
+          </h2>
 
           <div class="mb-6">
-            <h3 class="mb-3 font-semibold text-gray-800">Frontend Development</h3>
+            <h3 class="mb-3 text-xs font-semibold tracking-wide text-gray-400 uppercase">
+              Frontend
+            </h3>
             <div class="flex flex-wrap gap-2">
-              <span class="rounded-full bg-blue-100 px-3 py-1 text-sm text-blue-800">Vue.js</span>
-              <span class="rounded-full bg-blue-100 px-3 py-1 text-sm text-blue-800">React.js</span>
-              <span class="rounded-full bg-blue-100 px-3 py-1 text-sm text-blue-800">HTML/CSS</span>
-              <span class="rounded-full bg-blue-100 px-3 py-1 text-sm text-blue-800"
-                >JavaScript</span
-              >
+              <span class="rounded border border-gray-200 px-3 py-1 text-sm text-gray-700">
+                Vue.js
+              </span>
+              <span class="rounded border border-gray-200 px-3 py-1 text-sm text-gray-700">
+                React.js
+              </span>
+              <span class="rounded border border-gray-200 px-3 py-1 text-sm text-gray-700">
+                JavaScript
+              </span>
+              <span class="rounded border border-gray-200 px-3 py-1 text-sm text-gray-700">
+                HTML / CSS
+              </span>
             </div>
           </div>
 
           <div class="mb-6">
-            <h3 class="mb-3 font-semibold text-gray-800">Backend Development</h3>
+            <h3 class="mb-3 text-xs font-semibold tracking-wide text-gray-400 uppercase">
+              Backend & Data
+            </h3>
             <div class="flex flex-wrap gap-2">
-              <span class="rounded-full bg-green-100 px-3 py-1 text-sm text-green-800"
-                >C# .NET</span
-              >
-              <span class="rounded-full bg-green-100 px-3 py-1 text-sm text-green-800"
-                >Node.js</span
-              >
-              <span class="rounded-full bg-green-100 px-3 py-1 text-sm text-green-800"
-                >SQL Server</span
-              >
-              <span class="rounded-full bg-green-100 px-3 py-1 text-sm text-green-800"
-                >ASP.NET</span
-              >
+              <span class="rounded border border-gray-200 px-3 py-1 text-sm text-gray-700">
+                C# .NET
+              </span>
+              <span class="rounded border border-gray-200 px-3 py-1 text-sm text-gray-700">
+                ASP.NET
+              </span>
+              <span class="rounded border border-gray-200 px-3 py-1 text-sm text-gray-700">
+                Node.js
+              </span>
+              <span class="rounded border border-gray-200 px-3 py-1 text-sm text-gray-700">
+                Java
+              </span>
+              <span class="rounded border border-gray-200 px-3 py-1 text-sm text-gray-700">
+                SQL Server
+              </span>
+              <span class="rounded border border-gray-200 px-3 py-1 text-sm text-gray-700">
+                Docker
+              </span>
             </div>
           </div>
 
           <div class="mb-6">
-            <h3 class="mb-3 font-semibold text-gray-800">Design & UX</h3>
+            <h3 class="mb-3 text-xs font-semibold tracking-wide text-gray-400 uppercase">
+              Design & UX
+            </h3>
             <div class="flex flex-wrap gap-2">
-              <span class="rounded-full bg-purple-100 px-3 py-1 text-sm text-purple-800"
-                >Adobe XD</span
-              >
-              <span class="rounded-full bg-purple-100 px-3 py-1 text-sm text-purple-800"
-                >Figma</span
-              >
-              <span class="rounded-full bg-purple-100 px-3 py-1 text-sm text-purple-800"
-                >Wireframing</span
-              >
-              <span class="rounded-full bg-purple-100 px-3 py-1 text-sm text-purple-800"
-                >User Journey Mapping</span
-              >
+              <span class="rounded border border-gray-200 px-3 py-1 text-sm text-gray-700">
+                Figma
+              </span>
+              <span class="rounded border border-gray-200 px-3 py-1 text-sm text-gray-700">
+                Adobe XD
+              </span>
+              <span class="rounded border border-gray-200 px-3 py-1 text-sm text-gray-700">
+                Design Systems
+              </span>
+              <span class="rounded border border-gray-200 px-3 py-1 text-sm text-gray-700">
+                Wireframing
+              </span>
             </div>
           </div>
 
-          <div class="mb-6">
-            <h3 class="mb-3 font-semibold text-gray-800">Project Management</h3>
+          <div>
+            <h3 class="mb-3 text-xs font-semibold tracking-wide text-gray-400 uppercase">
+              DevOps & PM
+            </h3>
             <div class="flex flex-wrap gap-2">
-              <span class="rounded-full bg-orange-100 px-3 py-1 text-sm text-orange-800"
-                >Agile</span
-              >
-              <span class="rounded-full bg-orange-100 px-3 py-1 text-sm text-orange-800">JIRA</span>
-              <span class="rounded-full bg-orange-100 px-3 py-1 text-sm text-orange-800"
-                >Azure DevOps</span
-              >
-              <span class="rounded-full bg-orange-100 px-3 py-1 text-sm text-orange-800"
-                >Product Strategy</span
-              >
+              <span class="rounded border border-gray-200 px-3 py-1 text-sm text-gray-700">
+                Azure DevOps
+              </span>
+              <span class="rounded border border-gray-200 px-3 py-1 text-sm text-gray-700">
+                Git
+              </span>
+              <span class="rounded border border-gray-200 px-3 py-1 text-sm text-gray-700">
+                Agile
+              </span>
+              <span class="rounded border border-gray-200 px-3 py-1 text-sm text-gray-700">
+                JIRA
+              </span>
+              <span class="rounded border border-gray-200 px-3 py-1 text-sm text-gray-700">
+                Trello
+              </span>
             </div>
           </div>
         </div>
 
         <!-- Background -->
         <div>
-          <h2 class="mb-6 text-2xl font-bold text-gray-900">Background</h2>
+          <h2 class="mb-8 text-xs font-black tracking-widest text-gray-900 uppercase">
+            Background
+          </h2>
 
-          <div class="space-y-6">
+          <div class="space-y-7">
             <div>
-              <h3 class="mb-2 font-semibold text-gray-800">Education</h3>
-              <p class="text-sm text-gray-600">
-                <strong>Bachelor of Science in Information Technology</strong><br />
-                Asian College of Technology - IEF (2019)
+              <h3 class="mb-2 text-xs font-semibold tracking-wide text-gray-400 uppercase">
+                Education
+              </h3>
+              <p class="text-sm leading-relaxed text-gray-700">
+                <strong class="font-semibold text-gray-900">
+                  Bachelor of Science in Information Technology
+                </strong>
+                <br />
+                Asian College of Technology – IEF
+                <span class="text-gray-400">(2019)</span>
               </p>
             </div>
 
             <div>
-              <h3 class="mb-2 font-semibold text-gray-800">What I Bring</h3>
-              <ul class="space-y-2 text-sm text-gray-600">
-                <li class="flex items-start">
-                  <span class="mr-2 text-blue-500">•</span>
-                  <span>Full-stack perspective with strong UX focus</span>
+              <h3 class="mb-2 text-xs font-semibold tracking-wide text-gray-400 uppercase">
+                What I Bring
+              </h3>
+              <ul class="space-y-2">
+                <li class="flex items-start gap-2 text-sm text-gray-600">
+                  <span class="mt-1.5 h-1.5 w-1.5 flex-shrink-0 rounded-full bg-amber-400"></span>
+                  Full-stack perspective with strong UX focus
                 </li>
-                <li class="flex items-start">
-                  <span class="mr-2 text-blue-500">•</span>
-                  <span>Product management experience with technical depth</span>
+                <li class="flex items-start gap-2 text-sm text-gray-600">
+                  <span class="mt-1.5 h-1.5 w-1.5 flex-shrink-0 rounded-full bg-amber-400"></span>
+                  Product management experience with technical depth
                 </li>
-                <li class="flex items-start">
-                  <span class="mr-2 text-blue-500">•</span>
-                  <span>Cross-cultural communication skills</span>
+                <li class="flex items-start gap-2 text-sm text-gray-600">
+                  <span class="mt-1.5 h-1.5 w-1.5 flex-shrink-0 rounded-full bg-amber-400"></span>
+                  Cross-cultural communication skills
                 </li>
-                <li class="flex items-start">
-                  <span class="mr-2 text-blue-500">•</span>
-                  <span>Proven track record in international teams</span>
+                <li class="flex items-start gap-2 text-sm text-gray-600">
+                  <span class="mt-1.5 h-1.5 w-1.5 flex-shrink-0 rounded-full bg-amber-400"></span>
+                  Proven track record in international teams
                 </li>
               </ul>
             </div>
 
             <div>
-              <h3 class="mb-2 font-semibold text-gray-800">Beyond Work</h3>
-              <p class="text-sm text-gray-600">
-                When I'm not coding or designing, I enjoy exploring new technologies and
-                methodologies that can improve both user experience and developer productivity. I'm
-                particularly interested in how design systems can scale across large organizations.
-              </p>
+              <h3 class="mb-2 text-xs font-semibold tracking-wide text-gray-400 uppercase">
+                Training
+              </h3>
+              <p class="text-sm text-gray-600">Agile Essentials — LegalMatch Philippines (2018)</p>
             </div>
 
             <div>
-              <h3 class="mb-2 font-semibold text-gray-800">Let's Connect</h3>
-              <p class="text-sm text-gray-600">
-                I'm always interested in discussing challenging projects, UX innovation, or
-                opportunities to create solutions that make a real impact.
+              <h3 class="mb-2 text-xs font-semibold tracking-wide text-gray-400 uppercase">
+                Let's Connect
+              </h3>
+              <p class="text-sm leading-relaxed text-gray-600">
+                Open to opportunities in software engineering, product management, and IT
+                consultancy.
               </p>
             </div>
           </div>
@@ -217,7 +267,6 @@
 </template>
 
 <style scoped>
-  /* Animation keyframes */
   @keyframes fadeInUp {
     from {
       opacity: 0;
@@ -226,17 +275,6 @@
     to {
       opacity: 1;
       transform: translateY(0);
-    }
-  }
-
-  @keyframes fadeInLeft {
-    from {
-      opacity: 0;
-      transform: translateX(-30px);
-    }
-    to {
-      opacity: 1;
-      transform: translateX(0);
     }
   }
 
@@ -254,7 +292,7 @@
   @keyframes scaleIn {
     from {
       opacity: 0;
-      transform: scale(0.9);
+      transform: scale(0.95);
     }
     to {
       opacity: 1;
@@ -262,24 +300,8 @@
     }
   }
 
-  @keyframes slideInDown {
-    from {
-      opacity: 0;
-      transform: translateY(-20px);
-    }
-    to {
-      opacity: 1;
-      transform: translateY(0);
-    }
-  }
-
-  /* Animation classes */
   .animate-fade-in-up {
     animation: fadeInUp 0.8s ease-out forwards;
-  }
-
-  .animate-fade-in-left {
-    animation: fadeInLeft 0.8s ease-out forwards;
   }
 
   .animate-fade-in-right {
@@ -290,16 +312,10 @@
     animation: scaleIn 1s ease-out forwards;
   }
 
-  .animate-slide-in-down {
-    animation: slideInDown 0.6s ease-out forwards;
-  }
-
-  /* Initial hidden state */
   .animate-hidden {
     opacity: 0;
   }
 
-  /* Staggered animation delays */
   .delay-100 {
     animation-delay: 0.1s;
   }
@@ -314,40 +330,5 @@
   }
   .delay-500 {
     animation-delay: 0.5s;
-  }
-  .delay-600 {
-    animation-delay: 0.6s;
-  }
-  .delay-700 {
-    animation-delay: 0.7s;
-  }
-
-  /* Smooth transitions for hover effects */
-  .transition-all {
-    transition: all 0.3s ease;
-  }
-
-  .hover-lift:hover {
-    transform: translateY(-5px);
-    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.1);
-  }
-
-  /* Subtle background animation */
-  .bg-gradient-animated {
-    background: linear-gradient(-45deg, #f8fafc, #f1f5f9, #e2e8f0, #f8fafc);
-    background-size: 400% 400%;
-    animation: gradientShift 10s ease infinite;
-  }
-
-  @keyframes gradientShift {
-    0% {
-      background-position: 0% 50%;
-    }
-    50% {
-      background-position: 100% 50%;
-    }
-    100% {
-      background-position: 0% 50%;
-    }
   }
 </style>
